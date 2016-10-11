@@ -1,1 +1,0 @@
-copyright @2016 gdc
