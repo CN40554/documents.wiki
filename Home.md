@@ -2,6 +2,7 @@
 title: "GDC 개발자 가이드"
 ---
 ![](http://10.113.166.239/lgw/game-category-alpha/img/icon/icon-154_1456798515_1474596362.png)
+![](http://10.113.166.239/lgw/game-category-alpha/img/icon/icon-154_1456798515_1474596362.png)
 # Role 정의
 | Role Type   | Description            | Note          |
 | ----------- | ---------------------- | ------------- |
